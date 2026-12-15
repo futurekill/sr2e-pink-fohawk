@@ -90,7 +90,7 @@ const combatPool = Math.max(0, Math.floor(
 
 // Melee damage codes, from the items' own printed formulas.
 const spur = of("cyberware").find(i => i.system.damageCode?.includes("Str"));
-const spurPower = A.strength.value + 2;                       // (Str+2)L, p.246
+const spurPower = A.strength.value;                           // (Str)M, core p.101
 const fistPower = A.strength.value + unarmedPower;            // (Str+3)M, Shadowtech p.42
 
 // ------------------------------------------------------------------- palette
@@ -261,7 +261,7 @@ const tactics = [
   `Two actions most turns. Spend the first closing — everything he is good at `
   + `happens inside one metre, and Reach +1 means he swings first.`,
   `Fists are the default: ${fistPower}M Stun drops people without killing them. `
-  + `The spurs (${spurPower}L Physical) mean he has decided.`,
+  + `The spurs (${spurPower}M Physical) mean he has decided.`,
   `Intelligence ${A.intelligence.value}, Willpower ${A.willpower.value} — he `
   + `misses things and resists spells badly. He is the hammer, not the eyes. `
   + `And he cannot read: hand him a picture, or nothing.`
@@ -303,7 +303,7 @@ ry += 12;
 const attacks = [
   ["Fist (bone lacing)", `${fistPower}M Stun`, "Unarmed 6"],
   ["Fist — physical", `${Math.ceil(fistPower / 2)}M Physical`, "half Power, p.42"],
-  [spur ? spur.name + "s" : "Spur", `${spurPower}L Physical`, "Armed 7"],
+  [spur ? spur.name + "s" : "Spur", `${spurPower}M Physical`, "Unarmed 6"],
   ["Reach", "+1 (troll)", "opposed melee"]
 ];
 for (const [n, dmg, note] of attacks) {

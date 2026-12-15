@@ -2,6 +2,12 @@
 
 All notable changes to `sr2e-pink-fohawk`.
 
+## 0.1.1 — 2026-12-14
+
+### Fixed
+- **Mel's spurs** do (Str)M, 16M Physical, with Unarmed Combat 6 (core p.101, p.70; sr2e 0.183.1). They did 18L with
+  Armed Combat. The printable sheet says so too.
+
 ## 0.1.0 — 2026-08-11
 
 ### Added

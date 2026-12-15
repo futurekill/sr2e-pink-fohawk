@@ -26,7 +26,7 @@ Import Mel from the **Pink Fohawk — Cast** compendium onto a scene, then:
 | 5 | Armour | 9 / 7 (Full Heavy 8/6 + 1/1 titanium lacing) |
 | 6 | Roll Damage Resistance | 15 dice (Body 14 + 1 troll Dermal Armour) |
 | 7 | Attack with fists | 19M Stun |
-| 8 | Attack with a spur | 18L Physical, Armed Combat 7 |
+| 8 | Attack with a spur | 16M Physical, Unarmed Combat 6 |
 | 9 | Roll Initiative in combat | Three dice; he acts on two passes against a Reaction 4 opponent |
 | 10 | Drop the token on a 1 m grid | Occupies 2×2; token is linked (edits to the sheet follow the token) |
 
