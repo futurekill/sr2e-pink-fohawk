@@ -44,3 +44,6 @@ bioware items lose their source and Body Index reads 0.
 
 - Tina Bonemeal exists only as Mel's contact, not as her own NPC actor.
 - No scenes, journals, or roll tables yet — this module is cast-only.
+
+## Foundry v14
+- [x] On 14.369 every pack opens with no invalid entry (2026-12-19). Repeat on each new v14 build the table moves to.

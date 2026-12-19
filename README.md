@@ -1,6 +1,6 @@
 # Shadowrun 2E: Pink Fohawk
 
-A Foundry VTT V13 module for the [Shadowrun 2nd Edition system](https://github.com/futurekill/sr2e-foundryvtt) (`sr2e`). Player characters and cast for the Pink Fohawk table.
+A Foundry VTT module for the [Shadowrun 2nd Edition system](https://github.com/futurekill/sr2e-foundryvtt) (`sr2e`). Player characters and cast for the Pink Fohawk table.
 
 ## Contents
 
@@ -15,7 +15,7 @@ A Foundry VTT V13 module for the [Shadowrun 2nd Edition system](https://github.c
 
 ## Requirements
 
-- Foundry VTT V13
+- Foundry VTT V13 or V14
 - The `sr2e` system, version 0.89.0 or later
 - The `sr2e-shadowtech` module
 
